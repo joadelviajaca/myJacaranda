@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import Layout from './components/Layout';
 
+
+
 // Avisos de partida (fase 3)
 const initialNotices = [
   { id: 1, title: 'Entrega del proyecto de DWEC', date: '28/11', read: false },
